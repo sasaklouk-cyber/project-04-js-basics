@@ -1,9 +1,19 @@
-// ПЗ №4. Дополните код.
-const studentName = 'Ваше имя';
+const studentName = 'Иван Иванов';
 const courseName = 'Основы веб-разработки';
-let completedTasks = 0;
+let completedTasks = 4;
 const totalTasks = 10;
 
-// TODO: вычислите remainingTasks и progress.
-// TODO: выведите результаты в console.log().
-// TODO: добавьте if ... else.
+const remainingTasks = totalTasks - completedTasks;
+
+const progress = Math.round((completedTasks / totalTasks) * 100);
+
+console.log('Студент:', studentName);
+console.log('Курс:', courseName);
+console.log('Осталось заданий:', remainingTasks);
+console.log('Процент выполнения:', progress + '%');
+
+if (completedTasks === totalTasks) {
+    console.log('Спринт завершён');
+} else {
+    console.log('Продолжайте работу');
+}
