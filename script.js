@@ -1,4 +1,5 @@
 const studentName = 'Иван Иванов';
+const courseName = 'Основы веб-разработки';
 
 let completedTasks = 10;
 const totalTasks = 10;
